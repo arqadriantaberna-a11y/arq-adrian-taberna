@@ -16,7 +16,7 @@ mkdirSync(cssDir,{recursive:true});
 writeFileSync(join(cssDir,"research.css"),css);
 const outImgDir=join(root,"images","research-responsive");
 mkdirSync(outImgDir,{recursive:true});
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;":"&quot;"}[c]));
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const usedImages=new Map();
 const allImagePaths=new Set([
  ...data.method.map(x=>x.image),
