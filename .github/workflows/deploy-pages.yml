@@ -171,6 +171,20 @@ jobs:
       - name: Crear variantes responsive a partir de imágenes originales
         run: node scripts/build-responsive-images.mjs
 
+      - name: Publicar Método, Atlas de conceptos y estudio Casa Patio
+        run: node scripts/add-method-atlas.mjs
+
+      - name: Validar contenido de investigación y material original
+        run: |
+          node --check scripts/add-method-atlas.mjs
+          for path in metodo atlas atlas/el-vacio atlas/el-limite atlas/la-luz; do
+            test -f "out/$path/index.html"
+            grep -q 'research.css' "out/$path/index.html"
+          done
+          grep -q 'id="rs-research-section"' out/index.html
+          grep -q 'rs-case-bridge' out/proyectos/casa-patio/index.html
+          test -s out/research/research.css
+
       - name: Comprobar JS externo y peso de portada
         run: |
           node --check out/editorial/legacy-home.js
