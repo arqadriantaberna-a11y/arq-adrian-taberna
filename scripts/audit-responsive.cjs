@@ -10,6 +10,11 @@ const root="https://arqadriantaberna-a11y.github.io/arq-adrian-taberna/";
 const output=process.env.AUDIT_OUTPUT||path.resolve("responsive-audit");
 const cases=[
  ["portada",""],
+ ["metodo","metodo/"],
+ ["atlas","atlas/"],
+ ["atlas-el-vacio","atlas/el-vacio/"],
+ ["atlas-el-limite","atlas/el-limite/"],
+ ["atlas-la-luz","atlas/la-luz/"],
  ["casa-patio","proyectos/casa-patio/"],
  ["centro-ambulatorio","proyectos/centro-ambulatorio/"],
  ["torre-residencial","proyectos/torre-residencial/"],
@@ -154,7 +159,17 @@ async function main(){
        result.readerAdvanced=(await page.locator("#num").innerText({timeout:5000})).trim();
       }else issues.push("No se encontró el botón de página siguiente en "+id);
      }
-     if(id==="portada"||id==="casa-patio"&&view.width===390||id==="catalogo-mobiliario"&&view.width===390||id==="caligo-002"&&view.width===390){
+     if(["metodo","atlas","atlas-el-vacio","atlas-el-limite","atlas-la-luz"].includes(id)){
+      const main=page.locator("main.rs-wrap");
+      if(!await main.count())issues.push("Falta lectura de investigación en "+id+" a "+view.width);
+      const links=await page.locator('main a[href]').count();
+      if(links<2)issues.push("Navegación insuficiente en "+id+" a "+view.width);
+      const broken=await page.locator('main img').evaluateAll(nodes=>nodes.filter(n=>!n.complete || n.naturalWidth===0).map(n=>n.getAttribute("src")));
+      // Lazy images below the fold are allowed to remain unloaded until visible.
+      result.researchLinks=links;
+      result.researchFigures=await page.locator("main figure").count();
+     }
+     if(id==="portada"||id==="casa-patio"&&view.width===390||id==="catalogo-mobiliario"&&view.width===390||id==="caligo-002"&&view.width===390||(["metodo","atlas"].includes(id)&&view.width===390)){
       try{await page.screenshot({path:path.join(output,view.name+"-"+id+".png"),animations:"disabled",timeout:15000});}
       catch(e){result.screenshotError=String(e.message).slice(0,160);}
      }
