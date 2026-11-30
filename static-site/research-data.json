@@ -1,0 +1,124 @@
+{
+  "version": "2026-11-29",
+  "editorialNote": "Textos interpretativos construidos a partir de la documentación publicada de proyectos conceptuales y académicos. No documentan una cronología histórica ni obras construidas.",
+  "method": [
+    {
+      "index": "01",
+      "slug": "observacion",
+      "title": "Observar antes de dibujar",
+      "key": "Uso, sitio, cuerpo y hábitos",
+      "image": "images/casa-patio-new/casa-01.jpeg",
+      "imageAlt": "Planta general del estudio conceptual Casa Patio",
+      "imageCaption": "Casa Patio · Planta general. La lectura del uso y de las relaciones espaciales se contrasta en la planta publicada.",
+      "text": "Un proyecto empieza con preguntas que todavía no tienen una forma. ¿Qué actividades reúne el programa? ¿Qué necesita privacidad y qué puede compartirse? ¿Cómo se aproxima alguien a un espacio y dónde se detiene? La observación no es una estética del boceto: es un modo de distinguir necesidades, relaciones y restricciones antes de fijar una solución. En mobiliario, esa escala cambia, pero la pregunta continúa siendo el uso: apoyar, guardar, alcanzar, sentarse, circular.",
+      "evidence": "La planta general de Casa Patio permite examinar la posición relativa de los recintos y su relación con el espacio abierto central. Esta lectura es posible a partir de la documentación disponible; no presupone un relevamiento de campo documentado."
+    },
+    {
+      "index": "02",
+      "slug": "hipotesis",
+      "title": "Formular una hipótesis espacial",
+      "key": "Una decisión que organiza otras",
+      "image": "images/casa-patio-new/casa-29.jpeg",
+      "imageAlt": "Esquema del vacío central y sistema espacial en Casa Patio",
+      "imageCaption": "Casa Patio · Esquema del vacío central; material original del proyecto.",
+      "text": "La idea rectora debe poder explicarse sin depender de una imagen espectacular. En Casa Patio, la hipótesis es reconocible: el patio no se incorpora como sobrante entre ambientes, sino como centro que enlaza recorridos, visuales, iluminación y paisaje. La decisión se puede comprobar al comparar un esquema de relaciones con la planta y los cortes. Una hipótesis proyectual gana valor cuando permite leer el conjunto y, sobre todo, cuando admite preguntas críticas.",
+      "evidence": "El esquema publicado identifica el vacío central y su organización espacial; no se presenta como el primer dibujo ni como una etapa cronológicamente fechada."
+    },
+    {
+      "index": "03",
+      "slug": "experimentacion",
+      "title": "Examinar las alternativas",
+      "key": "Croquis, esquemas y modelos",
+      "image": "images/casa-patio-new/casa-32.jpeg",
+      "imageAlt": "Croquis de fachada y acceso de Casa Patio",
+      "imageCaption": "Casa Patio · Croquis de fachada y acceso incluido en el book original.",
+      "text": "El croquis permite estudiar relaciones con rapidez; el esquema abstrae una operación, mientras una maqueta de estudio permite revisar volumen, proporción y presencia del vacío. Son instrumentos distintos y ninguno reemplaza al otro. Presentar estas representaciones juntas permite entender qué se está intentando resolver y qué preguntas permanecen abiertas. Para que el relato sea honesto, una representación posterior no debe hacerse pasar por un borrador inicial, ni una visualización digital por una maqueta física documentada.",
+      "evidence": "Se reúnen formatos ya presentes en Casa Patio. Su orden en el portfolio es editorial y no una reconstrucción de las sesiones reales de trabajo."
+    },
+    {
+      "index": "04",
+      "slug": "resolucion",
+      "title": "Resolver mediante documentación",
+      "key": "Plantas, cortes y decisiones verificables",
+      "image": "images/casa-patio-new/casa-03.jpeg",
+      "imageAlt": "Corte longitudinal de Casa Patio",
+      "imageCaption": "Casa Patio · Corte longitudinal A-A de la documentación original.",
+      "text": "Una intención espacial debe atravesar una prueba más exigente que la imagen: ser legible en planta, sección y elevación. El corte muestra relaciones verticales y entradas de luz; la planta pone a prueba distancias, accesos y distribución; las elevaciones registran la expresión de los límites. En esta etapa interesa distinguir qué está definido en un proyecto conceptual de aquello que requeriría cálculo, coordinación o documentación ejecutiva para ser construido.",
+      "evidence": "La documentación publicada permite leer la propuesta de Casa Patio; no se afirma que los planos sean documentación ejecutiva apta para obra."
+    },
+    {
+      "index": "05",
+      "slug": "comunicacion",
+      "title": "Comunicar sin distorsionar",
+      "key": "Representación, créditos y lectura",
+      "image": "images/casa-patio-new/casa-08.jpeg",
+      "imageAlt": "Visualización del patio central de Casa Patio",
+      "imageCaption": "Casa Patio · Visualización arquitectónica del patio.",
+      "text": "La representación no debe reemplazar el proyecto ni contradecirlo. La selección de imágenes, el orden del book y sus epígrafes construyen una lectura: aproximación, acceso, interior, patio, detalle y documentación. El objetivo es que las imágenes comuniquen con claridad lo que está resuelto y reconozcan lo que permanece abierto. Por eso las fotografías de obra, los renders, los croquis y las maquetas necesitan identificaciones diferentes, especialmente cuando el proyecto no fue construido.",
+      "evidence": "El book de Casa Patio distingue plantas, cortes, renders, esquemas y croquis. La lectura propuesta mantiene esos archivos sin alterar su geometría."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "el-vacio",
+      "index": "01",
+      "title": "El vacío",
+      "subtitle": "Un centro activo, no un espacio sobrante",
+      "lead": "El vacío en arquitectura no equivale a la ausencia de proyecto. Puede establecer orientaciones, distribuir relaciones y crear condiciones para la luz, el paisaje y el encuentro.",
+      "cover": "images/casa-patio-new/casa-08.jpeg",
+      "imageAlt": "Patio central de Casa Patio, visualización del proyecto conceptual",
+      "paragraphs": [
+        "Hablar del vacío únicamente en términos de superficie libre sería insuficiente. Su relevancia aparece cuando organiza posiciones y relaciones: qué se enfrenta, qué queda separado, de qué manera se atraviesa un recinto y cómo llega la luz. Un patio central permite observar con claridad esa condición, porque no solo recibe vegetación o asoleamiento; también modifica la experiencia de los espacios que lo rodean.",
+        "En Casa Patio, el espacio abierto central funciona como referencia común de los recintos. La distribución perimetral y las visuales hacia el interior del conjunto convierten ese centro en una herramienta de organización. La comparación entre plantas, cortes y esquemas publicados permite verificar ese principio sin necesidad de atribuirle una secuencia de diseño no documentada.",
+        "La misma palabra adquiere otro sentido en Habitar el Vacío: allí la propuesta concentra el programa sobre un borde y eleva parte de la arquitectura para liberar suelo. No se trata de otro patio doméstico, sino de una decisión vinculada con la continuidad del espacio natural. La idea conserva su nombre, pero no su operación.",
+        "La pregunta de investigación no es cuántas veces se utiliza el vacío, sino qué problema específico resuelve en cada caso. Esa diferencia permite que un interés recurrente se convierta en una tesis proyectual que pueda ponerse a prueba."
+      ],
+      "projects": [
+        "casa-patio",
+        "habitar-el-vacio",
+        "centro-ambulatorio"
+      ],
+      "newsletter": null
+    },
+    {
+      "slug": "el-limite",
+      "index": "02",
+      "title": "El límite",
+      "subtitle": "Separar también puede conectar",
+      "lead": "El límite es una decisión sobre contacto y distancia. Una fachada, un borde o un umbral no solo dividen: regulan cómo se llega, se ve y se comparte un espacio.",
+      "cover": "images/habitar-umbral-new/umbral-35.webp",
+      "imageAlt": "Visualización de Habitar el Umbral, proyecto académico de vivienda colectiva",
+      "paragraphs": [
+        "El límite suele representarse como una línea en el plano, pero su presencia espacial es más compleja. Puede ser espeso, habitable, transparente o discontinuo. Puede proteger la intimidad y, al mismo tiempo, ofrecer una transición gradual hacia lo colectivo. Pensarlo únicamente como separación oculta su capacidad para ordenar encuentros.",
+        "En Habitar el Umbral, la planta baja de uso común, las expansiones exteriores y la envolvente vegetal plantean relaciones entre la vida privada y los espacios compartidos. La condición de umbral aparece en esas transiciones, no como una etiqueta decorativa sino como una pregunta sobre qué puede pertenecer a más de una escala de uso.",
+        "En Casa Patio, el límite entre recintos interiores y patio es de otra naturaleza. Los cerramientos transparentes mantienen un vínculo visual con el centro abierto y permiten que los espacios se definan sin perder continuidad perceptiva. El proyecto no elimina la separación: la vuelve negociable mediante luz, vista y recorrido.",
+        "Estudiar los límites obliga a dejar de preguntar solo dónde termina un espacio. También exige entender qué experiencia comienza al atravesarlos y para quién se habilita esa transición."
+      ],
+      "projects": [
+        "habitar-el-umbral",
+        "casa-patio"
+      ],
+      "newsletter": "umbrales-que-construyen-comunidad"
+    },
+    {
+      "slug": "la-luz",
+      "index": "03",
+      "title": "La luz",
+      "subtitle": "La materia cambia con el tiempo",
+      "lead": "La luz natural hace visible la relación entre geometría, apertura y materialidad. No es una capa decorativa añadida al final del proyecto.",
+      "cover": "images/centro-ambulatorio-new/centro-20.jpeg",
+      "imageAlt": "Visualización del Centro Ambulatorio con patio ajardinado, proyecto conceptual",
+      "paragraphs": [
+        "Una sección arquitectónica puede revelar más sobre la luz que una imagen cuidadosamente iluminada. La posición de las aberturas, la profundidad de los recintos y los elementos de sombra determinan las condiciones de uso y la percepción del espacio. La luz no se limita a volver atractiva una superficie: también puede orientar, distinguir recorridos y otorgar descanso visual.",
+        "Casa Patio hace visible esta relación mediante un centro abierto que permite incorporar iluminación natural a los ambientes organizados en torno a él. La comparación de cortes y visualizaciones permite pensar la profundidad del interior, los reflejos y las sombras de la vegetación. Son lecturas del material publicado, no mediciones de asoleamiento o desempeño lumínico.",
+        "En el Centro Ambulatorio, el patio ajardinado aparece como referencia dentro de una organización de circulaciones y espacios de atención. La luz puede discutirse allí junto con orientación, legibilidad del recorrido y bienestar de uso, evitando confundir esa intención arquitectónica con una evaluación clínica o ambiental que todavía no existe.",
+        "La hipótesis que interesa sostener es que luz y materia no son categorías independientes. Un proyecto debe mostrar la relación entre ambas tanto en sus decisiones de diseño como en los instrumentos con los que las comunica."
+      ],
+      "projects": [
+        "casa-patio",
+        "centro-ambulatorio"
+      ],
+      "newsletter": null
+    }
+  ]
+}
