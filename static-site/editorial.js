@@ -30,6 +30,11 @@ function setupSearch(){
  entries.push({title:"Objetos de diseño",subtitle:"Objetos y materialidad",href:"#objetos",image:null});
  entries.push({title:"CALIGO N.º 002",subtitle:"El pasado sigue construyendo · Revista",href:"revista/caligo/n002/",image:"images/caligo/n002/p01.webp"});
  entries.push({title:"CALIGO N.º 001",subtitle:"¿Para quién construimos? · Revista",href:"revista/caligo/n001/",image:"images/caligo/n001/p01.webp"});
+ entries.push({title:"Método",subtitle:"Observación, hipótesis, croquis y documentación",href:"metodo/",image:"images/casa-patio-new/casa-29.jpeg"});
+ entries.push({title:"Atlas de arquitectura",subtitle:"Investigación · Vacío, límite y luz",href:"atlas/",image:"images/casa-patio-new/casa-08.jpeg"});
+ entries.push({title:"El vacío",subtitle:"Atlas · Espacio abierto y organización",href:"atlas/el-vacio/",image:"images/casa-patio-new/casa-08.jpeg"});
+ entries.push({title:"El límite",subtitle:"Atlas · Umbral y espacios compartidos",href:"atlas/el-limite/",image:"images/habitar-umbral-new/umbral-35.webp"});
+ entries.push({title:"La luz",subtitle:"Atlas · Geometría y materia",href:"atlas/la-luz/",image:"images/centro-ambulatorio-new/centro-20.jpeg"});
  entries.push({title:"Newsletter",subtitle:"Artículos sobre arquitectura y diseño",href:"#cuaderno",image:null});
  $$(".note-grid .note-card").forEach(a=>{
   const t=$("h3",a)?.textContent?.trim();if(t)entries.push({title:t,subtitle:"Newsletter / Artículo",href:a.getAttribute("href"),image:null});
