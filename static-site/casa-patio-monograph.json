@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "project": "casa-patio",
+  "code": "AT–001",
+  "title": "Un centro abierto que ordena la casa",
+  "overline": "Monografía de proyecto · Arquitectura residencial",
+  "dek": "Casa Patio se organiza en torno a una decisión precisa: convertir el patio central en una referencia compartida para los espacios, los recorridos, la luz y el paisaje.",
+  "disclaimer": "Proyecto conceptual de vivienda unifamiliar. Esta monografía interpreta documentación ya publicada; no acredita construcción, ejecución de obra, mediciones de desempeño ambiental ni una cronología de proyecto que no esté documentada.",
+  "intro": [
+    "En una vivienda de una sola planta, la distribución suele describirse por la posición de cada ambiente. Sin embargo, esa lectura dice poco sobre la experiencia de habitarlos: qué se ve al entrar, cómo se pasa de una actividad a otra y qué relación conservan los recintos con el exterior. Casa Patio permite examinar esas cuestiones desde un elemento que, a primera vista, podría confundirse con una superficie sin construir. El centro abierto no es el resultado de haber ocupado el perímetro; es el criterio con el que puede leerse la organización del conjunto.",
+    "Esta monografía no reconstruye un proceso histórico de trabajo. Reúne lo que muestran la planta, los cortes, los esquemas, los croquis y las visualizaciones disponibles, y lo ordena para distinguir tres niveles: la intención espacial, los recursos de representación que la sostienen y las decisiones que siguen abiertas por tratarse de un proyecto conceptual."
+  ],
+  "facts": [
+    [
+      "Tipología",
+      "Vivienda unifamiliar"
+    ],
+    [
+      "Alcance",
+      "Proyecto conceptual"
+    ],
+    [
+      "Configuración",
+      "Volumen compacto de una planta"
+    ],
+    [
+      "Sistema espacial",
+      "Recintos perimetrales y patio central"
+    ],
+    [
+      "Documentación",
+      "Plantas, cortes, elevaciones, esquemas, croquis y visualizaciones"
+    ]
+  ],
+  "documents": [
+    {
+      "key": "planta",
+      "image": "casa-01.jpeg",
+      "kind": "Planta",
+      "caption": "Planta general",
+      "number": "01",
+      "alt": "Planta general de Casa Patio"
+    },
+    {
+      "key": "cubiertas",
+      "image": "casa-02.jpeg",
+      "kind": "Planta",
+      "caption": "Planta de cubiertas",
+      "number": "02",
+      "alt": "Planta de cubiertas de Casa Patio"
+    },
+    {
+      "key": "corte-longitudinal",
+      "image": "casa-03.jpeg",
+      "kind": "Corte",
+      "caption": "Corte longitudinal A–A",
+      "number": "03",
+      "alt": "Corte longitudinal A - A de Casa Patio"
+    },
+    {
+      "key": "corte-transversal",
+      "image": "casa-04.jpeg",
+      "kind": "Corte",
+      "caption": "Corte transversal B–B",
+      "number": "04",
+      "alt": "Corte transversal B - B de Casa Patio"
+    },
+    {
+      "key": "patio",
+      "image": "casa-08.jpeg",
+      "kind": "Render",
+      "caption": "Patio central · vista exterior",
+      "number": "08",
+      "alt": "Patio central · vista exterior de Casa Patio"
+    },
+    {
+      "key": "estar",
+      "image": "casa-13.jpeg",
+      "kind": "Render",
+      "caption": "Estar y patio central",
+      "number": "13",
+      "alt": "Estar y patio central de Casa Patio"
+    },
+    {
+      "key": "esquema-vacio",
+      "image": "casa-29.jpeg",
+      "kind": "Esquema",
+      "caption": "Vacío central y sistema espacial",
+      "number": "29",
+      "alt": "Vacío central y sistema espacial de Casa Patio"
+    },
+    {
+      "key": "esquema-composicion",
+      "image": "casa-30.jpeg",
+      "kind": "Esquema",
+      "caption": "Secuencia de composición",
+      "number": "30",
+      "alt": "Secuencia de composición de Casa Patio"
+    },
+    {
+      "key": "croquis-acceso",
+      "image": "casa-32.jpeg",
+      "kind": "Croquis",
+      "caption": "Croquis de fachada y acceso",
+      "number": "32",
+      "alt": "Croquis de fachada y acceso de Casa Patio"
+    },
+    {
+      "key": "maqueta",
+      "image": "maqueta-nueva.png",
+      "kind": "Maqueta",
+      "caption": "Representación de maqueta",
+      "number": "M",
+      "alt": "Maqueta física de Casa Patio con patio central"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema",
+      "number": "01",
+      "overline": "Problema espacial",
+      "heading": "Distribuir no es solamente separar.",
+      "paragraphs": [
+        "El programa de una vivienda reúne actividades con grados distintos de exposición y de privacidad. Estar, descansar, cocinar y circular exigen relaciones funcionales, pero también condiciones perceptivas: cercanía o distancia, posibilidad de mirar hacia fuera, protección frente a vistas no deseadas y continuidad de la vida cotidiana. En Casa Patio, la existencia de sectores social, privado y de servicio alrededor de un espacio abierto ofrece una manera de ordenar esas tensiones sin que cada ambiente se convierta en una unidad autónoma.",
+        "La planta publicada permite reconocer una geometría compacta de desarrollo horizontal y un patio situado en el centro del sistema. La lectura no depende de atribuir dimensiones exactas que no están consignadas aquí. Importa la relación entre las piezas construidas y el espacio común: desde distintos recintos, el vacío aparece como una referencia reconocible y como un elemento que interrumpe la continuidad del volumen cerrado.",
+        "Esa configuración introduce una pregunta arquitectónica concreta: ¿cómo mantener la diferenciación funcional de una casa sin perder una experiencia espacial compartida? La propuesta responde mediante un centro abierto que acompaña los desplazamientos y conecta visualmente ámbitos distintos. Lo que no puede deducirse solo de esta documentación es que esa distribución sea la única posible, ni que represente una respuesta definitiva a un sitio real todavía no especificado."
+      ],
+      "evidence": [
+        "planta",
+        "croquis-acceso"
+      ]
+    },
+    {
+      "id": "hipotesis",
+      "number": "02",
+      "overline": "Hipótesis",
+      "heading": "El patio no es el resto.",
+      "paragraphs": [
+        "En una casa organizada alrededor de un patio, el espacio abierto puede considerarse un ambiente más. Esa descripción, sin embargo, no alcanza para explicar su papel. En Casa Patio, el centro vacío funciona como principio ordenador: distribuye relaciones entre los espacios, introduce profundidad visual y establece una presencia constante del paisaje inmediato. La diferencia está en que no se lee como una pieza añadida después de resolver los recintos, sino como una condición que permite comprenderlos en conjunto.",
+        "El esquema denominado «Vacío central y sistema espacial» sintetiza esa operación con mayor claridad que una visualización por sí sola. Al contrastarlo con la planta general, es posible examinar la relación entre perímetro construido y centro abierto. El esquema de composición agrega otra forma de lectura del mismo sistema. Ninguno de los dos documentos acredita por sí mismo una secuencia cronológica de decisiones: el orden de las imágenes dentro de este ensayo es una decisión editorial.",
+        "Hablar de un patio como organizador no equivale a convertirlo en solución universal. Su valor depende de que produzca relaciones específicas. En este caso, permite formular una hipótesis reconocible: la proximidad de los recintos a un centro ajardinado puede sostener unidad espacial sin borrar la distinción de usos. El resto de la documentación debe permitir discutir, y no simplemente repetir, esa afirmación."
+      ],
+      "evidence": [
+        "esquema-vacio",
+        "esquema-composicion"
+      ]
+    },
+    {
+      "id": "distribucion",
+      "number": "03",
+      "overline": "Organización y recorrido",
+      "heading": "Una referencia común para usos distintos.",
+      "paragraphs": [
+        "La distribución perimetral alrededor del patio introduce una continuidad que no exige que todos los espacios se abran de la misma manera. Cada ámbito conserva su función, mientras el centro aporta orientación y una relación visual compartida. En una planta compacta, esa condición puede ser especialmente significativa: el recorrido deja de comprenderse únicamente como una sucesión de puertas y pasillos, y pasa a incluir la percepción reiterada de un espacio exterior interiorizado por la casa.",
+        "Las visualizaciones del estar y del patio permiten leer esa continuidad desde la experiencia del interior. El vidrio aparece como límite material, pero también como recurso de contacto visual. La vegetación no está presentada como un objeto aislado de jardín; forma parte del campo visual de la vivienda y altera la manera de percibir el paso entre recintos y exterior. Nada de esto permite afirmar, por sí solo, condiciones de confort, ventilación o asoleamiento medidas.",
+        "También hay una tensión que merece atención. La centralidad del patio puede fortalecer la unidad de la casa, pero la relación entre transparencias y privacidad requiere definiciones más finas: ángulos de visión, tipos de cerramiento, control de reflejos y formas de uso. Reconocer esa tensión es más útil que describir la continuidad interior–exterior como una cualidad automáticamente resuelta."
+      ],
+      "evidence": [
+        "planta",
+        "estar",
+        "patio"
+      ]
+    },
+    {
+      "id": "documentacion",
+      "number": "04",
+      "overline": "Comprobación gráfica",
+      "heading": "De la idea al plano y al corte.",
+      "paragraphs": [
+        "La documentación adquiere valor cuando permite confrontar la intención con una representación distinta. Una planta ofrece información sobre distribución y proximidades; un corte examina relaciones verticales, espesores y aperturas; una elevación muestra cómo la envolvente expresa las decisiones adoptadas. Ninguno de esos instrumentos puede reemplazar por completo al otro. Por eso la lectura de Casa Patio comienza en la organización general, pero necesita volver a los cortes para que la idea del centro abierto no quede reducida a un esquema atractivo.",
+        "Los cortes longitudinal y transversal incluidos en el book permiten examinar cómo el vacío interrumpe el volumen de una planta y cómo se relaciona con los espacios contiguos. La planta de cubiertas aporta otra vista de la configuración volumétrica. Frente a una imagen atmosférica, estos documentos obligan a precisar qué pertenece a la geometría arquitectónica y qué se comunica mediante iluminación, vegetación o encuadre.",
+        "El material existente permite defender una lógica espacial, no certificar una solución de obra. No se presentan aquí detalles ejecutivos, coordinación de instalaciones, verificación estructural ni cálculos de comportamiento térmico o lumínico. La distinción es importante: una buena monografía no confunde claridad conceptual con completitud técnica."
+      ],
+      "evidence": [
+        "planta",
+        "cubiertas",
+        "corte-longitudinal",
+        "corte-transversal"
+      ]
+    },
+    {
+      "id": "materialidad",
+      "number": "05",
+      "overline": "Materia, apertura y paisaje",
+      "heading": "La sobriedad como soporte de la experiencia.",
+      "paragraphs": [
+        "El repertorio material publicado combina superficies minerales, cerramientos vidriados, perfiles oscuros y terminaciones de madera. Su lectura está vinculada con la idea espacial: las partes de expresión más estable definen el volumen construido, mientras las transparencias sostienen la relación perceptiva con el patio. La vegetación introduce una presencia de otra naturaleza, variable en su forma y en las sombras que proyecta.",
+        "La visualización del patio y las vistas interiores permiten observar un contraste entre la regularidad de la arquitectura y la condición orgánica del jardín. Ese contraste no necesita interpretarse como oposición entre naturaleza y artificio: es una relación deliberada entre ámbitos de diferente carácter. La apariencia de los materiales, sin embargo, no demuestra su especificación técnica, su durabilidad ni su modo de colocación.",
+        "En un desarrollo posterior, la coherencia de esta materialidad tendría que contrastarse con encuentros de carpintería, drenaje del patio, mantenimiento, impermeabilización, protección de las superficies expuestas y condiciones ambientales. Señalar estas preguntas no invalida la propuesta conceptual; permite comprender qué trabajo técnico haría falta para sostenerla."
+      ],
+      "evidence": [
+        "patio",
+        "estar",
+        "corte-transversal"
+      ]
+    },
+    {
+      "id": "representacion",
+      "number": "06",
+      "overline": "Representación y crítica",
+      "heading": "Qué demuestra el proyecto y qué permanece abierto.",
+      "paragraphs": [
+        "Casa Patio dispone de un conjunto amplio de imágenes: plantas, cortes, elevaciones, esquemas, croquis, visualizaciones y una representación de maqueta. Su principal fortaleza no reside en la cantidad de material, sino en que permite leer una misma idea desde registros complementarios. La planta explica relaciones; el esquema hace visible una operación; el corte examina la configuración espacial y el render permite anticipar una experiencia posible.",
+        "Conviene, sin embargo, no confundir esos registros. Una visualización no es una fotografía de una vivienda construida. Un croquis publicado no acredita necesariamente una etapa inicial del proceso. Una imagen de maqueta no reemplaza la identificación del soporte, la escala ni las condiciones de producción del modelo. En esta monografía, cada archivo conserva su denominación y se utiliza para discutir lo que permite observar, no para atribuirle una historia inexistente.",
+        "Las cuestiones abiertas forman parte de esa lectura crítica: la orientación y el clima de un terreno concreto, los requerimientos de privacidad, la respuesta del patio frente a lluvia y drenaje, la resolución constructiva del perímetro acristalado y las decisiones de accesibilidad y mantenimiento. La documentación disponible no permite dar esas cuestiones por verificadas. El proyecto puede ser conceptualmente legible y, al mismo tiempo, exigir una etapa posterior de definición antes de considerarse construible."
+      ],
+      "evidence": [
+        "croquis-acceso",
+        "maqueta",
+        "esquema-vacio"
+      ]
+    }
+  ],
+  "closingHeading": "El vacío como una decisión que puede discutirse.",
+  "closing": [
+    "Casa Patio propone una vivienda donde lo abierto participa de la estructura espacial. El patio orienta el conjunto, conecta visualmente ámbitos diferentes y permite relacionar arquitectura y vegetación sin convertir el jardín en un simple fondo de las imágenes. La idea se sostiene porque aparece de manera consistente en la planta, los esquemas, las secciones y las visualizaciones publicadas.",
+    "Su interés, como proyecto conceptual, reside en esa coherencia y en la posibilidad de examinarla críticamente. La arquitectura no queda demostrada por la intensidad de un render ni por la repetición de una palabra. Se vuelve más convincente cuando podemos señalar una operación, encontrarla en los documentos y reconocer aquello que todavía falta resolver."
+  ]
+}
