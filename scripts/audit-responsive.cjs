@@ -152,6 +152,32 @@ async function main(){
        }
       }
      }
+     if(id==="casa-patio"){
+      const study=page.locator("#lectura-critica");
+      result.monographPresent=(await study.count())===1;
+      result.monographChapters=await page.locator("#lectura-critica .cpmono-chapter").count();
+      result.monographDocumentLinks=await page.locator("#lectura-critica .cpmono-evidence-list a").count();
+      result.originalFigures=await page.locator("main figure").count();
+      if(!result.monographPresent||result.monographChapters!==6||result.monographDocumentLinks<10||result.originalFigures!==34){
+       issues.push("Monografía AT–001 incompleta a "+view.width+": "+JSON.stringify(result));
+      }
+      const evidence=page.locator('#lectura-critica .cpmono-evidence-list a').first();
+      if(await evidence.count()){
+       const href=await evidence.getAttribute("href");
+       const destination=page.locator(href);
+       if(!await destination.count())issues.push("Referencia a documentación inexistente: "+href);
+       else{
+        await evidence.click({timeout:8000});
+        result.monographEvidenceNavigated=page.url().endsWith(href);
+        if(!result.monographEvidenceNavigated)issues.push("Enlace al plano original no funcionó a "+view.width);
+       }
+      }
+      if(view.width===390||view.width===1440){
+       await page.locator("#cpmono-title").evaluate(el=>el.scrollIntoView({block:"start",behavior:"instant"}));
+       await page.screenshot({path:path.join(output,view.name+"-casa-patio-monografia.png"),animations:"disabled",timeout:15000});
+      }
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+     }
      if(id.startsWith("caligo-0")){
       const next=page.locator("#next");
       if(await next.count()){
