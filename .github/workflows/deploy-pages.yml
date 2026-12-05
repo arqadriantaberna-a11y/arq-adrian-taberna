@@ -185,6 +185,19 @@ jobs:
           grep -q 'rs-case-bridge' out/proyectos/casa-patio/index.html
           test -s out/research/research.css
 
+      - name: Publicar monografía crítica de Casa Patio AT–001
+        run: node scripts/add-casa-patio-monograph.mjs
+
+      - name: Verificar monografía y preservar las 34 figuras originales
+        run: |
+          node --check scripts/add-casa-patio-monograph.mjs
+          test -s out/research/casa-patio-monograph.css
+          grep -q 'id="lectura-critica"' out/proyectos/casa-patio/index.html
+          grep -q 'cpmono-doc-planta' out/proyectos/casa-patio/index.html
+          grep -q 'cpmono-doc-esquema-vacio' out/proyectos/casa-patio/index.html
+          test "$(grep -o 'class="cpmono-chapter"' out/proyectos/casa-patio/index.html | wc -l)" -eq 6
+          test "$(grep -o '<figure' out/proyectos/casa-patio/index.html | wc -l)" -eq 34
+
       - name: Comprobar JS externo y peso de portada
         run: |
           node --check out/editorial/legacy-home.js
